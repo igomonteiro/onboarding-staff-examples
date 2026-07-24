@@ -9,7 +9,7 @@ export default function Home() {
           <h1 className="text-3xl font-bold">Music School Staff Examples</h1>
           <p className="mt-2 text-indigo-200">
             Test dataset for crawler onboarding — 10 schools with varied staff
-            information patterns, plus one school with no staff data.
+            information patterns, plus edge-case pages for crawler validation.
           </p>
         </div>
       </header>
@@ -59,6 +59,30 @@ export default function Home() {
               About, programs, tuition, and contact only — zero staff members.
             </p>
             <p className="text-xs text-amber-600 mt-3">0 staff members →</p>
+          </Link>
+        </section>
+
+        <section className="mt-10 pt-10 border-t border-gray-200">
+          <h2 className="text-lg font-semibold text-gray-900 mb-2">
+            Student decoy (negative test)
+          </h2>
+          <p className="text-sm text-gray-600 mb-4">
+            Music school page listing students with staff-like cards — crawler
+            should not extract these as teachers or administrators.
+          </p>
+          <Link
+            href="/cedar-valley-music-school"
+            className="block p-5 bg-white border border-dashed border-teal-300 rounded-lg hover:border-teal-500 hover:shadow-md transition"
+          >
+            <h3 className="font-semibold text-lg text-gray-900">
+              Cedar Valley Music School
+            </h3>
+            <p className="text-sm text-gray-500 mt-1">Columbus, OH</p>
+            <p className="text-sm text-gray-600 mt-2">
+              24 student profiles in a grid — spotlight, recital, ensemble, and
+              honors sections. No staff listed.
+            </p>
+            <p className="text-xs text-teal-600 mt-3">0 staff · 24 students →</p>
           </Link>
         </section>
       </main>
