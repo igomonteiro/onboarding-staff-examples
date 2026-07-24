@@ -89,7 +89,7 @@ export default function CedarValleyMusicSchoolPage() {
 
       <footer className="border-t border-gray-200 py-6 px-6 text-center text-sm text-gray-500">
         <p>
-          {cedarValleySchool.name} — Crawler decoy test (students only) ·{" "}
+          {cedarValleySchool.name} — Staff via student bios (positive test) ·{" "}
           <Link href="/" className="text-teal-600 hover:underline">
             Back to index
           </Link>

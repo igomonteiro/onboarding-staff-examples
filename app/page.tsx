@@ -64,6 +64,30 @@ export default function Home() {
 
         <section className="mt-10 pt-10 border-t border-gray-200">
           <h2 className="text-lg font-semibold text-gray-900 mb-2">
+            Staff via student pages (positive test)
+          </h2>
+          <p className="text-sm text-gray-600 mb-4">
+            Student listing page where teacher names appear in bios (&quot;studies
+            with…&quot;) — crawler should extract staff from those references.
+          </p>
+          <Link
+            href="/cedar-valley-music-school"
+            className="block p-5 bg-white border border-teal-200 rounded-lg hover:border-teal-400 hover:shadow-md transition"
+          >
+            <h3 className="font-semibold text-lg text-gray-900">
+              Cedar Valley Music School
+            </h3>
+            <p className="text-sm text-gray-500 mt-1">Columbus, OH</p>
+            <p className="text-sm text-gray-600 mt-2">
+              24 student profiles with teacher names in bios and &quot;Studies
+              with&quot; fields.
+            </p>
+            <p className="text-xs text-teal-600 mt-3">Staff via student bios →</p>
+          </Link>
+        </section>
+
+        <section className="mt-10 pt-10 border-t border-gray-200">
+          <h2 className="text-lg font-semibold text-gray-900 mb-2">
             Student decoy (negative test)
           </h2>
           <p className="text-sm text-gray-600 mb-4">
@@ -71,18 +95,17 @@ export default function Home() {
             should not extract these as teachers or administrators.
           </p>
           <Link
-            href="/cedar-valley-music-school"
-            className="block p-5 bg-white border border-dashed border-teal-300 rounded-lg hover:border-teal-500 hover:shadow-md transition"
+            href="/willow-creek-music-academy"
+            className="block p-5 bg-white border border-dashed border-emerald-300 rounded-lg hover:border-emerald-500 hover:shadow-md transition"
           >
             <h3 className="font-semibold text-lg text-gray-900">
-              Cedar Valley Music School
+              Willow Creek Music Academy
             </h3>
-            <p className="text-sm text-gray-500 mt-1">Columbus, OH</p>
+            <p className="text-sm text-gray-500 mt-1">Boise, ID</p>
             <p className="text-sm text-gray-600 mt-2">
-              24 student profiles in a grid — spotlight, recital, ensemble, and
-              honors sections. No staff listed.
+              24 students only — no teacher names anywhere.
             </p>
-            <p className="text-xs text-teal-600 mt-3">0 staff · 24 students →</p>
+            <p className="text-xs text-emerald-600 mt-3">0 staff · 24 students →</p>
           </Link>
         </section>
       </main>
